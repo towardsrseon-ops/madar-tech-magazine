@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --madar-red: #C8102E;
+    --madar-red-dark: #A30D26;
+    --madar-bg: #F3F3F3;
+    --madar-surface: #FFFFFF;
+    --madar-text: #222222;
+    --madar-muted: #777777;
+    --madar-border: #E5E5E5;
+    --article-font-scale: 1;
+  }
+
+  html {
+    font-family: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-headline {
+    font-family: 'Cairo', 'IBM Plex Sans Arabic', sans-serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: 'IBM Plex Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek scrollbar for Latest News feed */
+.news-feed-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.news-feed-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.news-feed-scroll::-webkit-scrollbar-thumb {
+  background-color: #D1D5DB;
+  border-radius: 3px;
+}
+
+.dark .news-feed-scroll::-webkit-scrollbar-thumb {
+  background-color: #374151;
+}
+
+/* Horizontal scrollbar hiding for section nav */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Article reading typography */
+.article-prose {
+  font-size: calc(1.0625rem * var(--article-font-scale, 1));
+  line-height: 1.9;
+}
+
+.article-prose h2 {
+  font-size: calc(1.45rem * var(--article-font-scale, 1));
+  line-height: 1.45;
+  margin-top: 2rem;
+  margin-bottom: 0.85rem;
+  font-weight: 700;
+}
+
+.article-prose p {
+  margin-bottom: 1.35rem;
+}
+
+@keyframes ticker-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(50%);
+  }
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" fill="#0B0F17"/>
+  <defs>
+    <radialGradient id="htbGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#9FEF00" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#C8102E" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0B0F17" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#htbGlow)"/>
+  <polygon points="600,130 755,220 755,400 600,490 445,400 445,220" stroke="#9FEF00" stroke-width="3" fill="#111927" fill-opacity="0.85"/>
+  <polygon points="600,170 720,240 720,380 600,450 480,380 480,240" stroke="#C8102E" stroke-width="2" fill="none"/>
+  <text x="600" y="305" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="38" font-weight="bold">136 / 136</text>
+  <text x="600" y="352" text-anchor="middle" fill="#9FEF00" font-family="monospace" font-size="22" font-weight="bold">RANK #36 • CYBER_313</text>
+  <text x="600" y="555" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="20">HACK THE BOX • CYBER APOCALYPSE CTF 2026</text>
+</svg>
