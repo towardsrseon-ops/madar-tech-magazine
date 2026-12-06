@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { ShieldAlert } from 'lucide-react';
 
 interface MediaImageProps {
@@ -9,6 +9,10 @@ interface MediaImageProps {
 
 export const MediaImage: React.FC<MediaImageProps> = ({ src, alt, className = '' }) => {
   const [hasError, setHasError] = useState(false);
+
+  useEffect(() => {
+    setHasError(false);
+  }, [src]);
 
   if (hasError || !src) {
     return (
@@ -28,6 +32,7 @@ export const MediaImage: React.FC<MediaImageProps> = ({ src, alt, className = ''
       src={src}
       alt={alt}
       loading="lazy"
+      decoding="async"
       referrerPolicy="no-referrer"
       onError={() => setHasError(true)}
       className={className}
